@@ -2,7 +2,7 @@ const {test,expect} = require("@playwright/test")
 
 test('@Web Client App login',async ({page})=>{  
   
-    // test level autowait timeots for button, fill etc
+    // test level autowait timeots for button, fill etc //
     test.setTimeout(6000);
     page.setDefaultTimeout(9000);
     //test level expect timout
